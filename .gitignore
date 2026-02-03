@@ -1,2 +1,4 @@
 /target
 docs/book/
+config.bat
+node_modules
