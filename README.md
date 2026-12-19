@@ -9,10 +9,11 @@
 <a href="https://github.com/muhammad-fiaz/RDB"><img src="https://img.shields.io/github/license/muhammad-fiaz/RDB" alt="License"></a>
 <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/rust-1.70%2B-orange" alt="Rust"></a>
 <a href="https://github.com/muhammad-fiaz/RDB/actions/workflows/deploy-docs.yml"><img src="https://github.com/muhammad-fiaz/RDB/actions/workflows/deploy-docs.yml/badge.svg" alt="Build Docs"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p><em>High-performance, JSON-based relational database built entirely in Rust.</em></p>
 
-**📚 [Documentation](https://muhammad-fiaz.github.io/RDB/) | [Quick Start](https://muhammad-fiaz.github.io/RDB/introduction.html)**
+** [Documentation](https://muhammad-fiaz.github.io/RDB/) | [Quick Start](https://muhammad-fiaz.github.io/RDB/introduction.html)**
 
 </div>
 
@@ -20,7 +21,7 @@ Welcome to **RDB** - a high-performance, JSON-based relational database built en
 
 RDB is a modern relational database that combines the power of traditional SQL databases with the simplicity of JSON APIs. Instead of writing SQL strings, you send structured JSON objects to describe your queries.
 
-## 📥 Installation
+## Installation
 
 Download the latest release from [GitHub Releases](https://github.com/muhammad-fiaz/RDB/releases).
 
@@ -85,7 +86,7 @@ $env:Path += ";C:\Program Files\RDB"
 rdb --version
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # Initialize RDB
@@ -96,40 +97,40 @@ rdb start
 
 # Create your first table
 curl -X POST http://localhost:8080/query \
-  -H "Content-Type: application/json" \
-  -d '{
-    "CreateTable": {
-      "database": "main",
-      "table": "users",
-      "columns": [
-        {"name": "id", "type": "int", "primary_key": true},
-        {"name": "name", "type": "string"}
-      ]
-    }
-  }'
+ -H "Content-Type: application/json" \
+ -d '{
+ "CreateTable": {
+ "database": "main",
+ "table": "users",
+ "columns": [
+ {"name": "id", "type": "int", "primary_key": true},
+ {"name": "name", "type": "string"}
+ ]
+ }
+ }'
 ```
 
-## ✨ Features
+## Features
 
-- ✅ Complete CRUD operations (CREATE, SELECT, INSERT, UPDATE, DELETE, DROP)
-- ✅ 8 WHERE operators (=, !=, >, <, >=, <=, LIKE, IN)
-- ✅ ORDER BY, LIMIT, OFFSET support
-- ✅ Batch operations
-- ✅ Multi-layer caching (Query cache + Buffer pool + B+ tree)
-- ✅ JWT authentication with role-based access control
-- ✅ Dynamic configuration via config.toml
-- ✅ CLI management tools
-- ✅ Database auto-discovery
-- ✅ Comprehensive documentation
+- Complete CRUD operations (CREATE, SELECT, INSERT, UPDATE, DELETE, DROP)
+- 8 WHERE operators (=,!=, >, <, >=, <=, LIKE, IN)
+- ORDER BY, LIMIT, OFFSET support
+- Batch operations
+- Multi-layer caching (Query cache + Buffer pool + B+ tree)
+- JWT authentication with role-based access control
+- Dynamic configuration via config.toml
+- CLI management tools
+- Database auto-discovery
+- Comprehensive documentation
 
-## 📊 Performance
+## Performance
 
-- ⚡ **100,000 queries/second** (cached SELECT)
-- 📊 **90-98% cache hit rate**
-- 🚀 **10-50x faster** JSON parsing vs SQL
-- 💾 **O(log N)** indexed lookups
+- **100,000 queries/second** (cached SELECT)
+- **90-98% cache hit rate**
+- **10-50x faster** JSON parsing vs SQL
+- **O(log N)** indexed lookups
 
-## 📊 System Requirements
+## System Requirements
 
 | Component | Minimum | Recommended |
 |-----------|---------|-------------|
@@ -138,7 +139,7 @@ curl -X POST http://localhost:8080/query \
 | **CPU** | 1 core | 4+ cores |
 | **OS** | Linux 3.2+, macOS 10.12+, Windows 10+ | Latest |
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -165,18 +166,20 @@ curl http://localhost:8080/
 ```
 
 ### Get Help
-- 📖 **Docs:** https://muhammad-fiaz.github.io/RDB/
-- 🐛 **Issues:** https://github.com/muhammad-fiaz/RDB/issues
-- 💬 **Discussions:** https://github.com/muhammad-fiaz/RDB/discussions
+- **Docs:** https://muhammad-fiaz.github.io/RDB/
+- **Issues:** https://github.com/muhammad-fiaz/RDB/issues
+- **Discussions:** https://github.com/muhammad-fiaz/RDB/discussions
 
 If you encounter any database errors, please report them at: https://github.com/muhammad-fiaz/RDB/issues
 
-## 📝 Changelog
+## Changelog
 
 Visit [GitHub Releases](https://github.com/muhammad-fiaz/RDB/releases) for detailed changes.
 
-## 📄 License
+## License
 
 Licensed under the Apache License 2.0 - see [LICENSE](https://github.com/muhammad-fiaz/RDB/blob/main/LICENSE) for details.
 
+## Support
 
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
