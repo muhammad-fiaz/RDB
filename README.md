@@ -13,7 +13,7 @@
 
 <p><em>High-performance, JSON-based relational database built entirely in Rust.</em></p>
 
-** [Documentation](https://muhammad-fiaz.github.io/RDB/) | [Quick Start](https://muhammad-fiaz.github.io/RDB/introduction.html)**
+[Documentation](https://muhammad-fiaz.github.io/RDB/) | [Quick Start](https://muhammad-fiaz.github.io/RDB/introduction.html)
 
 </div>
 
